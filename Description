@@ -1,0 +1,21 @@
+# Food Delivery Data Integration – Hackathon Submission
+## Overview
+This project integrates food delivery data from multiple sources:
+- Orders data (CSV)
+- User master data (JSON)
+- Restaurant master data (SQL)
+All datasets are merged into a single consolidated dataset which serves
+as the **single source of truth** for analysis.
+
+## Files
+- Food_Delivery_Data_Integration.ipynb – Jupyter Notebook with full workflow
+- final_food_delivery_dataset.csv – Final merged dataset
+
+## Key Steps
+1. Load CSV, JSON, and SQL data
+2. Merge datasets using left joins
+3. Create final dataset
+4. Perform analytical queries
+
+## Note
+All answers in the hackathon are derived from the final dataset.
